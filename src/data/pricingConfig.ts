@@ -1,0 +1,355 @@
+export interface SparepartOption {
+  id: string;
+  name: string;
+  nameEn: string;
+  minPrice: number;
+  maxPrice: number;
+}
+
+export interface ServiceDefinition {
+  id: string;
+  name: string;
+  nameEn: string;
+  category: 'software' | 'maintenance' | 'upgrade' | 'hardware' | 'motherboard';
+  laborMin: number;
+  laborMax: number;
+  hasSparepart: boolean;
+  sparepartNote?: string;
+  sparepartNoteEn?: string;
+  sparepartOptions?: SparepartOption[];
+  description: string;
+  descriptionEn: string;
+}
+
+export interface ComplexityTier {
+  id: 'light' | 'standard' | 'heavy';
+  name: string;
+  nameEn: string;
+  multiplier: number;
+  desc: string;
+  descEn: string;
+}
+
+export const LAPTOP_SERVICES: ServiceDefinition[] = [
+  {
+    id: 'laptop_os_install',
+    name: 'Instal Ulang Windows + Driver Laptop Lengkap',
+    nameEn: 'Clean Windows Installation + Full Laptop Drivers',
+    category: 'software',
+    laborMin: 75000,
+    laborMax: 150000,
+    hasSparepart: false,
+    description: 'Instalasi bersih OS Windows, aktivasi driver touchpad presisi, battery management, shortcut Fn hotkeys, dan software kerja standar.',
+    descriptionEn: 'Clean Windows installation, precision touchpad drivers, battery management utility, Fn hotkey configuration, and essential office suite.',
+  },
+  {
+    id: 'laptop_cleaning_thermal',
+    name: 'Deep Cleaning & Repasting Thermal Paste Laptop',
+    nameEn: 'Laptop Deep Cleaning & Thermal Paste Repasting',
+    category: 'maintenance',
+    laborMin: 100000,
+    laborMax: 250000,
+    hasSparepart: false,
+    description: 'Pembongkaran casing laptop hati-hati, pembersihan debu kisi radiator fan, dan penggantian thermal paste konduktivitas tinggi pada CPU & GPU.',
+    descriptionEn: 'Careful chassis teardown, radiator fin and fan dust extraction, and premium high-conductivity thermal paste application on CPU & GPU.',
+  },
+  {
+    id: 'laptop_cleaning_only',
+    name: 'Cleaning Debu & Pembersihan Kipas Laptop Saja',
+    nameEn: 'Laptop Dust Cleaning & Fan Clearing Only',
+    category: 'maintenance',
+    laborMin: 75000,
+    laborMax: 150000,
+    hasSparepart: false,
+    description: 'Pembersihan debu blower pada heatsink, kipas, keyboard, dan lubang sirkulasi udara tanpa penggantian thermal paste.',
+    descriptionEn: 'Blower dust clearing across heatsink fins, cooling fan, keyboard deck, and ventilation vents without thermal paste replacement.',
+  },
+  {
+    id: 'laptop_ssd_upgrade',
+    name: 'Jasa Pemasangan & Upgrade SSD Laptop',
+    nameEn: 'Laptop SSD Upgrade & Installation Service',
+    category: 'upgrade',
+    laborMin: 50000,
+    laborMax: 100000,
+    hasSparepart: true,
+    sparepartNote: 'Tipe SSD Laptop: M.2 NVMe PCIe atau SATA 2.5"',
+    sparepartNoteEn: 'Laptop SSD Type: M.2 NVMe PCIe or 2.5" SATA',
+    sparepartOptions: [
+      { id: 'ssd_own', name: 'Bawa SSD Sendiri (Hanya Jasa Pasang)', nameEn: 'Bring Own SSD (Labor Fee Only)', minPrice: 0, maxPrice: 0 },
+      { id: 'ssd_256gb', name: 'Unit SSD 256 GB (NVMe / SATA)', nameEn: '256 GB SSD Unit (NVMe / SATA)', minPrice: 280000, maxPrice: 420000 },
+      { id: 'ssd_512gb', name: 'Unit SSD 512 GB (NVMe / SATA)', nameEn: '512 GB SSD Unit (NVMe / SATA)', minPrice: 480000, maxPrice: 750000 },
+      { id: 'ssd_1tb', name: 'Unit SSD 1 TB (NVMe High-Speed)', nameEn: '1 TB High-Speed NVMe SSD Unit', minPrice: 850000, maxPrice: 1350000 },
+    ],
+    description: 'Pemasangan fisik SSD pada slot M.2 atau bay SATA laptop, inisialisasi GPT, konfigurasi boot order BIOS.',
+    descriptionEn: 'Physical SSD mounting into M.2 slot or 2.5" SATA bay, GPT partition initialization, and BIOS boot configuration.',
+  },
+  {
+    id: 'laptop_ram_upgrade',
+    name: 'Jasa Pasang & Upgrade RAM Laptop (SODIMM)',
+    nameEn: 'Laptop RAM Upgrade Service (SODIMM)',
+    category: 'upgrade',
+    laborMin: 50000,
+    laborMax: 100000,
+    hasSparepart: true,
+    sparepartNote: 'Menggunakan modul memori SODIMM DDR3L / DDR4 / DDR5',
+    sparepartNoteEn: 'Requires SODIMM DDR3L / DDR4 / DDR5 memory modules',
+    sparepartOptions: [
+      { id: 'ram_own', name: 'Bawa RAM Sendiri (Hanya Jasa Pasang)', nameEn: 'Bring Own RAM (Labor Fee Only)', minPrice: 0, maxPrice: 0 },
+      { id: 'ram_8gb', name: 'Modul RAM SODIMM 8 GB DDR4', nameEn: '8 GB DDR4 SODIMM RAM Module', minPrice: 225000, maxPrice: 380000 },
+      { id: 'ram_16gb', name: 'Modul RAM SODIMM 16 GB DDR4', nameEn: '16 GB DDR4 SODIMM RAM Module', minPrice: 420000, maxPrice: 650000 },
+    ],
+    description: 'Pemasangan modul RAM SODIMM, verifikasi kompatibilitas dual-channel, dan stress test kestabilan memori.',
+    descriptionEn: 'SODIMM RAM module installation, dual-channel pairing verification, and memory stress tests for complete stability.',
+  },
+  {
+    id: 'laptop_data_migration',
+    name: 'Kloning Sistem & Migrasi Data HDD ke SSD Laptop',
+    nameEn: 'Laptop HDD to SSD System Cloning & Data Migration',
+    category: 'upgrade',
+    laborMin: 75000,
+    laborMax: 200000,
+    hasSparepart: false,
+    description: 'Kloning partisi Windows dan seluruh file pengguna secara utuh sehingga tidak perlu instal ulang aplikasi kerja.',
+    descriptionEn: 'Exact partition cloning of Windows and all personal files without needing to reinstall productivity applications.',
+  },
+  {
+    id: 'laptop_virus_software',
+    name: 'Pembersihan Virus, Adware & Perbaikan Software Laptop',
+    nameEn: 'Laptop Virus/Adware Removal & OS Optimization',
+    category: 'software',
+    laborMin: 50000,
+    laborMax: 150000,
+    hasSparepart: false,
+    description: 'Pembersihan malware/trojan, penghapusan browser hijacker, pemulihan folder tersembunyi, dan perbaikan crash Windows.',
+    descriptionEn: 'Malware/trojan disinfection, browser hijacker removal, recovering hidden folders, and fixing operating system crashes.',
+  },
+  {
+    id: 'laptop_hinge_repair',
+    name: 'Perbaikan Engsel & Rekondisi Casing Laptop Patah',
+    nameEn: 'Laptop Hinge Reconstruction & Broken Chassis Repair',
+    category: 'hardware',
+    laborMin: 150000,
+    laborMax: 450000,
+    hasSparepart: false,
+    description: 'Rekonstruksi dudukan mur baut engsel yang patah, pelumasan engsel seret, perbaikan frame bodi agar menutup normal.',
+    descriptionEn: 'Rebuilding cracked screw mounts, lubricating stiff hinge joints, and realigning chassis casing for smooth closure.',
+  },
+  {
+    id: 'laptop_keyboard_replace',
+    name: 'Penggantian Keyboard Laptop Baru (Tipe Tanam/Modul)',
+    nameEn: 'Laptop Keyboard Replacement (Riveted / Modular)',
+    category: 'hardware',
+    laborMin: 75000,
+    laborMax: 150000,
+    hasSparepart: true,
+    sparepartNote: 'Harga sparepart keyboard laptop berkisar Rp150.000–Rp400.000 menyesuaikan tipe dan model laptop.',
+    sparepartNoteEn: 'Replacement keyboard part prices range IDR 150,000–400,000 depending on specific laptop model and layout.',
+    description: 'Jasa bongkar pasang keyboard laptop (termasuk tipe tanam rivet motherboard) dan pengujian seluruh fungsi tuts.',
+    descriptionEn: 'Keyboard replacement labor (including motherboard rivet-mounted keyboards) and full key-matrix functionality check.',
+  },
+  {
+    id: 'laptop_battery_replace',
+    name: 'Penggantian Baterai Laptop',
+    nameEn: 'Laptop Battery Replacement Service',
+    category: 'hardware',
+    laborMin: 50000,
+    laborMax: 100000,
+    hasSparepart: true,
+    sparepartNote: 'Harga baterai baru berkisar Rp250.000–Rp750.000 menyesuaikan tipe (internal tanam/eksternal) dan originalitas.',
+    sparepartNoteEn: 'New replacement battery prices range IDR 250,000–750,000 depending on form factor and grade.',
+    description: 'Pemasangan baterai baru, kalibrasi sistem daya IC charging, dan pengetesan ketahanan pengisian daya.',
+    descriptionEn: 'New battery installation, charging IC power management calibration, and charging-cycle endurance testing.',
+  },
+  {
+    id: 'laptop_lcd_replace',
+    name: 'Penggantian Panel Layar LCD/LED Laptop',
+    nameEn: 'Laptop LCD / LED Screen Panel Replacement',
+    category: 'hardware',
+    laborMin: 100000,
+    laborMax: 200000,
+    hasSparepart: true,
+    sparepartNote: 'Harga panel layar berkisar Rp450.000–Rp1.400.000 tergantung ukuran (11.6"/14"/15.6", IPS/TN, 30/40 pin).',
+    sparepartNoteEn: 'Screen replacement prices range IDR 450,000–1,400,000 based on size (11.6"/14"/15.6", IPS/TN, 30/40 pin).',
+    description: 'Pelepasan frame bezel dengan presisi, pemasangan panel LCD baru, pengetesan sudut pandang, dan zero dead-pixel check.',
+    descriptionEn: 'Precision bezel disassembly, new display panel installation, viewing angle validation, and zero dead-pixel verification.',
+  },
+  {
+    id: 'laptop_mobo_repair',
+    name: 'Troubleshooting & Servis Motherboard Laptop (Mati Total/Short)',
+    nameEn: 'Laptop Motherboard Diagnostics & Repair (No Power / Short Circuit)',
+    category: 'motherboard',
+    laborMin: 300000,
+    laborMax: 1200000,
+    hasSparepart: false,
+    description: 'Diagnosa skema jalur power rail, penggantian komponen IC power/charging/mosfet yang korsleting, reballing chip controller.',
+    descriptionEn: 'Schematic power rail tracing, shorted MOSFET / charging IC component replacement, and controller chip reballing.',
+  },
+];
+
+export const PC_SERVICES: ServiceDefinition[] = [
+  {
+    id: 'pc_os_install',
+    name: 'Instal Ulang Windows + Driver Chipset & VGA PC Desktop',
+    nameEn: 'Desktop PC Windows Clean Reinstall + Chipset & GPU Drivers',
+    category: 'software',
+    laborMin: 50000,
+    laborMax: 120000,
+    hasSparepart: false,
+    description: 'Instalasi bersih Windows/Linux, setup driver motherboard, update driver GPU diskrit (Nvidia/AMD/Intel), dan software dasar.',
+    descriptionEn: 'Clean OS installation, motherboard chipset drivers, discrete GPU drivers (Nvidia/AMD/Intel), and essential software tools.',
+  },
+  {
+    id: 'pc_cleaning_cable',
+    name: 'Deep Cleaning Casing, Fan, Radiator & Cable Management PC',
+    nameEn: 'PC Tower Deep Cleaning, Fan/Radiator Dusting & Cable Management',
+    category: 'maintenance',
+    laborMin: 75000,
+    laborMax: 175000,
+    hasSparepart: false,
+    description: 'Pembersihan debu blower total pada casing tower, kisi filter udara, fan case, radiator cooler, dan penataan ulang kabel airflow.',
+    descriptionEn: 'Full chassis blower dust extraction, mesh air filter cleaning, cooler radiator maintenance, and airflow cable management.',
+  },
+  {
+    id: 'pc_cleaning_thermal',
+    name: 'Deep Cleaning PC + Repasting Thermal Paste CPU & VGA Card',
+    nameEn: 'Complete PC Deep Cleaning + CPU & GPU Thermal Repasting',
+    category: 'maintenance',
+    laborMin: 100000,
+    laborMax: 220000,
+    hasSparepart: false,
+    description: 'Bongkar heatsink CPU (Air Cooler / Water Cooler AIO), ganti pasta termal berkualitas, dan repasting kartu grafis GPU bila diperlukan.',
+    descriptionEn: 'Cooler teardown (Air Cooler / AIO Liquid Cooler), premium thermal paste application on CPU, and GPU repasting if necessary.',
+  },
+  {
+    id: 'pc_ssd_upgrade',
+    name: 'Jasa Pemasangan & Upgrade SSD / HDD PC Desktop',
+    nameEn: 'Desktop PC SSD / HDD Installation & Upgrade Service',
+    category: 'upgrade',
+    laborMin: 40000,
+    laborMax: 80000,
+    hasSparepart: true,
+    sparepartNote: 'Tipe SSD PC: M.2 NVMe PCIe atau SATA 2.5" / 3.5"',
+    sparepartNoteEn: 'Desktop SSD Type: M.2 NVMe PCIe or 2.5" / 3.5" SATA',
+    sparepartOptions: [
+      { id: 'ssd_pc_own', name: 'Bawa SSD Sendiri (Hanya Jasa Pasang)', nameEn: 'Bring Own SSD (Labor Fee Only)', minPrice: 0, maxPrice: 0 },
+      { id: 'ssd_pc_256gb', name: 'Unit SSD 256 GB (NVMe / SATA)', nameEn: '256 GB SSD Unit (NVMe / SATA)', minPrice: 280000, maxPrice: 420000 },
+      { id: 'ssd_pc_512gb', name: 'Unit SSD 512 GB (NVMe / SATA)', nameEn: '512 GB SSD Unit (NVMe / SATA)', minPrice: 480000, maxPrice: 750000 },
+      { id: 'ssd_pc_1tb', name: 'Unit SSD 1 TB (NVMe High-Speed)', nameEn: '1 TB High-Speed NVMe SSD Unit', minPrice: 850000, maxPrice: 1350000 },
+    ],
+    description: 'Pemasangan unit SSD ke motherboard/bracket casing, pemasangan kabel data SATA/baut M.2, dan inisialisasi partisi.',
+    descriptionEn: 'SSD mounting to motherboard or chassis cage, connecting SATA data/power or M.2 standoff screws, and partition initialization.',
+  },
+  {
+    id: 'pc_ram_upgrade',
+    name: 'Jasa Pasang & Upgrade RAM PC Desktop (Long-DIMM)',
+    nameEn: 'Desktop PC RAM Upgrade Service (Long-DIMM)',
+    category: 'upgrade',
+    laborMin: 35000,
+    laborMax: 75000,
+    hasSparepart: true,
+    sparepartNote: 'Modul RAM PC Desktop Long-DIMM DDR3 / DDR4 / DDR5',
+    sparepartNoteEn: 'Desktop PC Long-DIMM DDR3 / DDR4 / DDR5 memory modules',
+    sparepartOptions: [
+      { id: 'ram_pc_own', name: 'Bawa RAM Sendiri (Hanya Jasa Pasang)', nameEn: 'Bring Own RAM (Labor Fee Only)', minPrice: 0, maxPrice: 0 },
+      { id: 'ram_pc_8gb', name: 'Modul RAM PC 8 GB DDR4', nameEn: '8 GB DDR4 Desktop RAM Module', minPrice: 220000, maxPrice: 360000 },
+      { id: 'ram_pc_16gb', name: 'Modul RAM PC 16 GB DDR4', nameEn: '16 GB DDR4 Desktop RAM Module', minPrice: 400000, maxPrice: 620000 },
+    ],
+    description: 'Pemasangan keping RAM ke slot DIMM motherboard, aktivasi profil XMP/DOCP di BIOS, dan uji kestabilan memori.',
+    descriptionEn: 'Installing RAM sticks into motherboard DIMM slots, enabling XMP/DOCP profiles in BIOS, and memory stability benchmarking.',
+  },
+  {
+    id: 'pc_assembly_recasing',
+    name: 'Jasa Perakitan PC Baru / Pindah Casing (Re-Casing)',
+    nameEn: 'Custom PC Assembly / Re-Casing & Migration Service',
+    category: 'hardware',
+    laborMin: 100000,
+    laborMax: 250000,
+    hasSparepart: false,
+    description: 'Perakitan penuh seluruh komponen PC dari nol (Motherboard, CPU, Cooler, RAM, VGA, PSU, Storage), wiring rapi, dan uji nyala pertama.',
+    descriptionEn: 'Complete PC assembly from parts (Motherboard, CPU, Cooler, RAM, GPU, PSU, Storage), clean cable management, and first-POST verification.',
+  },
+  {
+    id: 'pc_psu_replace',
+    name: 'Penggantian & Instalasi Power Supply (PSU) PC Desktop',
+    nameEn: 'Desktop Power Supply (PSU) Replacement & Rewiring',
+    category: 'hardware',
+    laborMin: 50000,
+    laborMax: 100000,
+    hasSparepart: true,
+    sparepartNote: 'Harga PSU bersertifikasi 80 Plus berkisar Rp350.000–Rp950.000 tergantung daya (450W / 550W / 650W / 750W).',
+    sparepartNoteEn: '80-Plus certified PSU units range IDR 350,000–950,000 depending on rated wattage (450W / 550W / 650W / 750W).',
+    description: 'Pemasangan PSU baru ke casing, manajemen kabel daya 24-pin ATX, 8-pin CPU, PCIe VGA, dan kabel SATA.',
+    descriptionEn: 'Installing new PSU into chassis, organizing 24-pin ATX, 8-pin CPU, PCIe GPU, and SATA power cables cleanly.',
+  },
+  {
+    id: 'pc_troubleshoot_no_display',
+    name: 'Troubleshooting PC No Display / BSOD / Mati Mendadak',
+    nameEn: 'Desktop PC No Display / BSOD / Crash Diagnostic',
+    category: 'hardware',
+    laborMin: 75000,
+    laborMax: 150000,
+    hasSparepart: false,
+    description: 'Isolasi diagnosa hardware secara bertahap: pengetesan PSU tester, RAM slot check, display output GPU, reset CMOS, dan stabilitas boot.',
+    descriptionEn: 'Hardware diagnostic isolation: PSU tester verification, RAM slot check, GPU display output, CMOS reset, and boot stability check.',
+  },
+  {
+    id: 'pc_data_migration',
+    name: 'Kloning Sistem & Backup Data PC Desktop',
+    nameEn: 'Desktop PC OS Drive Cloning & Backup Service',
+    category: 'upgrade',
+    laborMin: 60000,
+    laborMax: 150000,
+    hasSparepart: false,
+    description: 'Migrasi partisi sistem operasi lama ke storage baru tanpa merubah konfigurasi program dan data penting.',
+    descriptionEn: 'Cloning operating system partitions onto new storage without altering program configurations or crucial files.',
+  },
+  {
+    id: 'pc_virus_software',
+    name: 'Pembersihan Virus & Optimasi Sistem Windows PC',
+    nameEn: 'Desktop PC Virus Removal & Windows Optimization',
+    category: 'software',
+    laborMin: 50000,
+    laborMax: 125000,
+    hasSparepart: false,
+    description: 'Pembersihan tuntas virus, malware, adware startup, perbaikan registry rusak, dan optimalisasi servis latar belakang.',
+    descriptionEn: 'Complete removal of viruses, malware, and startup adware, repairing corrupted registry keys, and optimizing background services.',
+  },
+  {
+    id: 'pc_mobo_repair',
+    name: 'Perbaikan Motherboard PC Desktop / Socket Pin / Flash BIOS',
+    nameEn: 'Desktop Motherboard Repair / Bent CPU Pin / BIOS Flash',
+    category: 'motherboard',
+    laborMin: 200000,
+    laborMax: 600000,
+    hasSparepart: false,
+    description: 'Perbaikan pin soket CPU LGA bengkok, flash chip BIOS menggunakan programmer eksternal, atau penggantian kapasitor/mosfet VRM.',
+    descriptionEn: 'Straightening bent LGA socket pins, external EEPROM BIOS flashing, or replacing failed VRM capacitors and MOSFETs.',
+  },
+];
+
+export const COMPLEXITY_TIERS: ComplexityTier[] = [
+  {
+    id: 'light',
+    name: 'Ringan (Standard)',
+    nameEn: 'Minor (Standard)',
+    multiplier: 1.0,
+    desc: 'Pengerjaan reguler tanpa komplikasi baut dol atau korosi.',
+    descEn: 'Routine service without stripped screws, oxidation, or board corrosion.',
+  },
+  {
+    id: 'standard',
+    name: 'Sedang (Menengah)',
+    nameEn: 'Moderate',
+    multiplier: 1.15,
+    desc: 'Pengerjaan laptop slim/gaming atau casing PC dengan penataan kabel padat.',
+    descEn: 'Slim/gaming laptops or dense desktop enclosures requiring extra disassembly time.',
+  },
+  {
+    id: 'heavy',
+    name: 'Kompleks / Berat',
+    nameEn: 'Severe / Complex',
+    multiplier: 1.35,
+    desc: 'Terdapat korosi, jalur hangus, engsel pecah parah, atau baut slek.',
+    descEn: 'Significant liquid corrosion, burnt PCB traces, fractured hinges, or stripped screws.',
+  },
+];

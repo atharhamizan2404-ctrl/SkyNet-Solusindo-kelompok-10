@@ -1,0 +1,365 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "whyUs": "Why Us",
+    "process": "Work Process",
+    "portfolio": "Portfolio",
+    "calculator": "Price Estimator",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "consultation": "Consultation",
+    "theme": "Theme",
+    "language": "Language",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "hero": {
+    "badge": "Trusted Computer & Laptop Repair Service",
+    "headline": "Your Device. Our Expertise.",
+    "subheadline": "Professional laptop and computer repair solutions to keep your technology running at its best every day.",
+    "ctaPrimary": "Get Consultation",
+    "ctaSecondary": "Explore Services",
+    "whatsappMessage": "Hello SkyNet Solusindo, I would like to consult about computer/laptop repair services.",
+    "trustPoint1": "Direct WhatsApp Consultation",
+    "trustPoint2": "Problem-Focused Diagnosis",
+    "trustPoint3": "Transparent Cost Estimates Before Work"
+  },
+  "about": {
+    "badge": "About SkyNet Solusindo",
+    "title": "Our Dedication to the Health of Your Computing Devices",
+    "intro": "SkyNet Solusindo is a dedicated service provider specializing in the repair, maintenance, and performance enhancement of computers and laptops. We understand that your computing devices are essential tools for productivity, business, and study.",
+    "focusTitle": "Primary Service Focus",
+    "focusDesc": "We focus our expertise on resolving hardware and software issues across desktop computers, custom PC builds, and laptops from all major manufacturers.",
+    "commitmentTitle": "Service Commitment",
+    "commitmentDesc": "We prioritize precision, transparency in our repair methodologies, and providing tailored, cost-effective solutions without unnecessary expenses.",
+    "approachTitle": "Customer-Oriented Approach",
+    "approachDesc": "Every service begins by listening carefully to your device symptoms, conducting thorough inspections, and communicating honest cost estimates before initiating repairs."
+  },
+  "services": {
+    "badge": "Specialized Services",
+    "title": "Complete Solutions for Computers & Laptops",
+    "subtitle": "Targeted repair and maintenance solutions addressing hardware failures, operating system glitches, and performance bottlenecks.",
+    "consultBtn": "Consult for This Service",
+    "priceNote": "* Final costs are determined following physical inspection and technician diagnosis.",
+    "items": {
+      "laptopRepair": {
+        "title": "Laptop Repair",
+        "description": "Comprehensive troubleshooting for dead units, blank screens, broken hinges, keyboard failures, battery issues, and charging port replacements.",
+        "whatsapp": "Hello SkyNet Solusindo, I would like to consult about laptop repair services."
+      },
+      "pcRepair": {
+        "title": "Computer & PC Repair",
+        "description": "Diagnostics and repair for no-display issues, boot loops, failed power supplies, motherboard issues, and component replacements for desktop PCs.",
+        "whatsapp": "Hello SkyNet Solusindo, I need repair assistance for my desktop computer/PC."
+      },
+      "osInstall": {
+        "title": "Windows & Software Installation",
+        "description": "Clean installation of Windows or Linux, verified hardware drivers, productivity software suites, and safe system partition alignment.",
+        "whatsapp": "Hello SkyNet Solusindo, I need assistance with operating system installation and software setup."
+      },
+      "upgrade": {
+        "title": "RAM & SSD Upgrade",
+        "description": "Expanding RAM capacity and upgrading traditional mechanical hard drives to high-speed NVMe/SATA SSDs to multiply system responsiveness.",
+        "whatsapp": "Hello SkyNet Solusindo, I would like to consult about upgrading RAM and SSD for my device."
+      },
+      "virusRemoval": {
+        "title": "Virus & Malware Removal",
+        "description": "Thorough detection and neutralization of adware, spyware, trojans, and ransomware. Restoring hidden system files and securing personal data.",
+        "whatsapp": "Hello SkyNet Solusindo, my device appears to be infected with viruses/malware and requires treatment."
+      },
+      "troubleshooting": {
+        "title": "Hardware & Software Troubleshooting",
+        "description": "In-depth diagnostics to identify root causes of Blue Screen of Death (BSOD), system freezes, boot errors, driver conflicts, and instability.",
+        "whatsapp": "Hello SkyNet Solusindo, I am experiencing technical glitches and need hardware/software troubleshooting."
+      },
+      "maintenance": {
+        "title": "Computer Maintenance & Optimization",
+        "description": "Heatsink and fan dust removal, applying premium thermal paste on CPUs and GPUs to reduce operating temperatures and prevent thermal throttling.",
+        "whatsapp": "Hello SkyNet Solusindo, I would like to book routine maintenance, thermal repasting, and cleaning for my laptop/PC."
+      }
+    }
+  },
+  "whyUs": {
+    "badge": "Why Choose Us",
+    "title": "Core Service Principles We Uphold",
+    "subtitle": "Your peace of mind and trust remain our highest priority through every phase of device servicing.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Consultation Before Action",
+        "description": "Discuss your device concerns openly without hesitation. We listen carefully to all reported symptoms before taking physical steps."
+      },
+      {
+        "number": "02",
+        "title": "Transparent Cost Estimates",
+        "description": "Cost breakdowns are shared clearly upfront. No hidden charges or unauthorized parts replacements without your consent."
+      },
+      {
+        "number": "03",
+        "title": "Targeted Problem Inspection",
+        "description": "Device examination focuses precisely on your reported symptoms to eliminate guesswork, saving both time and cost."
+      },
+      {
+        "number": "04",
+        "title": "Appropriate Recommendations",
+        "description": "We offer pragmatic, proportionate repair options tailored to your actual workload and planned budget."
+      },
+      {
+        "number": "05",
+        "title": "Clear & Friendly Communication",
+        "description": "Technical insights are communicated in plain, accessible language with direct progress updates via our official WhatsApp."
+      }
+    ]
+  },
+  "process": {
+    "badge": "Standardized Workflow",
+    "title": "Six Steps to Device Restoration",
+    "subtitle": "A structured and transparent repair journey from initial consultation to final device handover.",
+    "stepLabel": "Step {{step}}",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Initial Consultation",
+        "description": "Share your device symptoms or upgrade goals via our website form or direct WhatsApp message."
+      },
+      {
+        "step": "02",
+        "title": "Physical Inspection & Diagnosis",
+        "description": "The device is examined systematically to isolate the root cause of hardware or software failure."
+      },
+      {
+        "step": "03",
+        "title": "Cost Estimation",
+        "description": "Our technician prepares a transparent breakdown of turnaround time and estimated expenses based on diagnostic findings."
+      },
+      {
+        "step": "04",
+        "title": "Customer Approval",
+        "description": "Repair work commences only after you have reviewed and formally approved the proposed estimate."
+      },
+      {
+        "step": "05",
+        "title": "Technical Repair Execution",
+        "description": "Component servicing, parts replacement, cleaning, or software setup is carried out with high craftsmanship."
+      },
+      {
+        "step": "06",
+        "title": "Testing & Handover",
+        "description": "Your device undergoes stability and thermal stress testing before being returned to you in peak operating condition."
+      }
+    ]
+  },
+  "portfolio": {
+    "badge": "Work Documentation",
+    "title": "Case Studies & Actual Repairs",
+    "subtitle": "Documented technical workflows and performance restoration cases handled at SkyNet Solusindo.",
+    "filterAll": "All Cases",
+    "viewDetails": "View Complete Documentation",
+    "closeModal": "Close",
+    "before": "Initial Condition / Issue",
+    "after": "Technical Outcome",
+    "consultCase": "Consult on Similar Issue",
+    "items": [
+      {
+        "id": "case-1",
+        "category": "laptop",
+        "categoryLabel": "Laptop Maintenance",
+        "title": "Thermal Cleaning & Overheat Throttling Fix for Gaming Laptop",
+        "description": "CPU temperatures reached 94°C during moderate multitasking with loud fan noise caused by heavy dust buildup and petrified thermal paste.",
+        "before": "Laptop experienced sudden thermal shutdowns and severe throttling after 15 minutes of use.",
+        "after": "Radiator fan deep cleaning, high-conductivity thermal paste repasted; temperature stabilized at 68°C under optimal load.",
+        "tags": ["Overheating", "Repaste Thermal", "Deep Cleaning"],
+        "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "case-2",
+        "category": "upgrade",
+        "categoryLabel": "RAM & SSD Upgrade",
+        "title": "HDD to NVMe SSD Migration & 16GB RAM Expansion",
+        "description": "Office laptop suffering from continuous 100% disk usage, taking over 4 minutes to boot with persistent application freezes.",
+        "before": "Boot time 4 minutes 10 seconds; frequent not-responding errors in productivity apps.",
+        "after": "Cloned OS and files to high-speed NVMe M.2 SSD; boot time reduced to 11 seconds with instantaneous responsiveness.",
+        "tags": ["SSD NVMe", "Upgrade RAM", "Data Cloning"],
+        "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "case-3",
+        "category": "pc",
+        "categoryLabel": "PC Repair",
+        "title": "Desktop PC No-Display Diagnostic & Power Supply Replacement",
+        "description": "Custom desktop PC powered on with spinning fans but failed to output video signal to monitor following a sudden power surge.",
+        "before": "PC powered on but produced no POST boot signal to any display output.",
+        "after": "Diagnosed degraded 12V power rail on PSU. Replaced with an 80-Plus certified unit, restoring full PC stability.",
+        "tags": ["No Display", "PSU Diagnostic", "PC Desktop"],
+        "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "case-4",
+        "category": "software",
+        "categoryLabel": "Windows & Malware",
+        "title": "Adware Spyware Neutralization & Clean Windows 11 Reinstall",
+        "description": "Laptop infected with browser hijackers, generating suspicious popup advertisements and consuming excessive memory.",
+        "before": "Browser redirected to hazardous domains; background processes heavily choked system resources.",
+        "after": "Safely backed up client files, performed clean Windows installation, configured official drivers, restored lightweight operation.",
+        "tags": ["Adware Removal", "Clean Install", "Driver Setup"],
+        "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
+      }
+    ]
+  },
+  "calculator": {
+    "badge": "Price Estimator",
+    "title": "Estimate Your Service Requirements",
+    "subtitle": "Select your device category and preferred service to review a transparent initial cost estimate range.",
+    "deviceTitle": "1. Select Device Category",
+    "serviceTitle": "2. Select Primary Service",
+    "addonsTitle": "3. Optional Add-ons",
+    "summaryTitle": "Initial Estimate Summary",
+    "selectedDevice": "Device",
+    "selectedService": "Primary Service",
+    "selectedAddons": "Add-ons",
+    "baseEstimate": "Initial Estimate Range",
+    "disclaimer": "IMPORTANT: These figures reflect initial labor and service fee ranges. Final pricing depends on physical diagnostic findings, repair complexity, and replacement hardware parts costs if needed.",
+    "whatsappBtn": "Consult on This Estimate via WhatsApp",
+    "devices": {
+      "laptop": "Laptop / Notebook",
+      "pc": "Desktop Computer / PC",
+      "aio": "All-in-One PC"
+    },
+    "services": {
+      "maintenance": {
+        "name": "Maintenance & Thermal Repaste",
+        "range": "IDR 75,000 - 150,000",
+        "desc": "Deep fan heatsink dust removal, motherboard cleaning, and premium processor thermal repasting."
+      },
+      "upgrade": {
+        "name": "SSD or RAM Installation / Upgrade",
+        "range": "IDR 50,000 - 100,000*",
+        "desc": "Component installation labor, BIOS configuration, and memory stress tests (excludes RAM/SSD hardware unit price)."
+      },
+      "os": {
+        "name": "OS Reinstall & Driver Configuration",
+        "range": "IDR 75,000 - 120,000",
+        "desc": "Windows/Linux clean install, complete driver setup, system updates, and essential productivity tools."
+      },
+      "virus": {
+        "name": "Virus & Malware Removal",
+        "range": "IDR 60,000 - 100,000",
+        "desc": "Comprehensive malware scanning, sterilization of corrupted files, and recovering hidden folder attributes."
+      },
+      "troubleshooting": {
+        "name": "Component Troubleshooting / BSOD",
+        "range": "IDR 75,000 - 150,000",
+        "desc": "In-depth diagnostic tracing of hardware faults or driver conflicts causing blue screens."
+      },
+      "repair": {
+        "name": "Physical / Hinge / Port Repair",
+        "range": "IDR 100,000 - 250,000*",
+        "desc": "Rebuilding broken laptop hinges, loose DC-in power jack repair, or power button replacements."
+      }
+    },
+    "addons": {
+      "backup": {
+        "name": "Data Backup (up to 50GB)",
+        "price": "+ IDR 35,000"
+      },
+      "express": {
+        "name": "Priority / Express Handling",
+        "price": "+ IDR 50,000"
+      },
+      "cleaning": {
+        "name": "Chassis & Display Detailing",
+        "price": "+ IDR 25,000"
+      }
+    }
+  },
+  "faq": {
+    "badge": "Frequently Asked Questions",
+    "title": "Clear Answers to Common Questions",
+    "subtitle": "Find straightforward answers regarding our workflow, diagnostic approach, and service principles.",
+    "items": [
+      {
+        "question": "Can I consult beforehand before committing to a repair?",
+        "answer": "Absolutely. You are encouraged to contact us via WhatsApp to describe your device symptoms, discuss potential solutions, and receive initial price ranges without any obligation to proceed."
+      },
+      {
+        "question": "How long does device inspection and repair usually take?",
+        "answer": "Initial diagnostic inspection typically takes between 15 and 60 minutes. Standard repairs like OS reinstallation, thermal paste repasting, or RAM/SSD upgrades are usually completed same-day. For complex component repairs, our technician provides an estimated timeframe following diagnosis."
+      },
+      {
+        "question": "Is my personal data safe during device servicing?",
+        "answer": "Data privacy and security are fundamental principles of our service. We do not access personal files outside of strict technical requirements. When repairs involve storage drives, we always discuss backup alternatives beforehand."
+      },
+      {
+        "question": "How are final repair costs determined?",
+        "answer": "We always inform you of labor estimates and spare parts costs (if replacements are required) upfront. Technical repair work begins only after you have given formal approval."
+      },
+      {
+        "question": "Does SkyNet Solusindo service and upgrade all laptop brands?",
+        "answer": "We service major brands including Asus, Acer, Lenovo, HP, Dell, MSI, and others, provided the device has compatible expansion slots. We verify socket specifications (DDR4/DDR5, SATA/NVMe) to ensure parts match precisely."
+      },
+      {
+        "question": "What happens if I decide not to proceed after diagnosis?",
+        "answer": "If you choose not to proceed after diagnosis, your device is returned in its original condition with an honest, transparent summary of its diagnostic status."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Get In Touch",
+    "title": "Consultation & Service Booking",
+    "subtitle": "Send your device details via the form below or visit our workshop in Surakarta for direct assistance.",
+    "infoTitle": "Workshop Information",
+    "companyName": "SkyNet Solusindo",
+    "businessType": "Computer & laptop repair, maintenance, and performance optimization services.",
+    "addressTitle": "Physical Address",
+    "address": "Jl. Digital Nusantara No. 18, Kelurahan Manahan, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah 57139",
+    "mapsBtn": "Open in Google Maps",
+    "waTitle": "Official WhatsApp",
+    "waNumber": "+62 858-6814-0539",
+    "waDirectBtn": "Chat on WhatsApp Directly",
+    "hoursTitle": "Service Hours",
+    "hours": "Monday - Saturday: 09:00 - 18:00 WIB (Sunday: By Appointment)",
+    "formTitle": "Consultation & Booking Form",
+    "formSubtitle": "Fill in the details below. Your submission will be cleanly compiled into an official WhatsApp message to our technician.",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "phoneLabel": "WhatsApp Number",
+    "phonePlaceholder": "Example: +62 812-3456-7890",
+    "deviceLabel": "Device Category & Model",
+    "devicePlaceholder": "Example: Asus VivoBook 14 Laptop / Core i5 Custom Desktop",
+    "serviceLabel": "Required Service",
+    "servicePlaceholder": "Select a service...",
+    "serviceOptions": {
+      "laptop": "Laptop Repair & Maintenance",
+      "pc": "Desktop Computer & PC Repair",
+      "upgrade": "RAM & SSD Upgrade",
+      "os": "Windows & Software Installation",
+      "virus": "Virus & Malware Removal",
+      "thermal": "Thermal Paste Repasting & Cleaning",
+      "troubleshoot": "BSOD / Hardware Troubleshooting"
+    },
+    "issueLabel": "Problem Description & Symptoms",
+    "issuePlaceholder": "Describe the malfunction (e.g., frequent blue screens, loud fan noise, sluggish boot)...",
+    "submitBtn": "Compile & Send to WhatsApp",
+    "submitting": "Preparing message...",
+    "disclaimer": "Note: This form formats your inquiry into a direct WhatsApp message to official SkyNet Solusindo technicians.",
+    "errors": {
+      "name": "Full name is required.",
+      "phone": "Valid WhatsApp number is required (at least 9 digits).",
+      "device": "Device model/category is required.",
+      "service": "Please select the service you require.",
+      "issue": "Please describe your problem (minimum 10 characters)."
+    }
+  },
+  "footer": {
+    "companyDesc": "Trusted computer and laptop repair, maintenance, and performance enhancement in Surakarta. Committed to accurate diagnosis and transparent pricing.",
+    "quickLinks": "Quick Navigation",
+    "servicesTitle": "Repair Services",
+    "contactTitle": "Workshop Contact",
+    "officialWa": "Official WhatsApp: +62 858-6814-0539",
+    "backToTop": "Back to top",
+    "rights": "All Rights Reserved."
+  }
+}

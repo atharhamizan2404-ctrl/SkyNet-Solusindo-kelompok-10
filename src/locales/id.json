@@ -1,0 +1,365 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "services": "Layanan",
+    "whyUs": "Keunggulan",
+    "process": "Proses Kerja",
+    "portfolio": "Portofolio",
+    "calculator": "Estimasi Biaya",
+    "faq": "FAQ",
+    "contact": "Kontak",
+    "consultation": "Konsultasi",
+    "theme": "Tema",
+    "language": "Bahasa",
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Sistem"
+  },
+  "hero": {
+    "badge": "Layanan Servis Komputer & Laptop Terpercaya",
+    "headline": "Perangkat Anda. Keahlian Kami.",
+    "subheadline": "Solusi perbaikan komputer dan laptop profesional untuk memastikan teknologi Anda bekerja pada performa terbaiknya setiap hari.",
+    "ctaPrimary": "Konsultasi Sekarang",
+    "ctaSecondary": "Jelajahi Layanan",
+    "whatsappMessage": "Halo SkyNet Solusindo, saya ingin konsultasi mengenai perbaikan komputer/laptop.",
+    "trustPoint1": "Konsultasi Langsung via WhatsApp",
+    "trustPoint2": "Diagnosis Terarah Sesuai Kendala",
+    "trustPoint3": "Estimasi Transparan Sebelum Pengerjaan"
+  },
+  "about": {
+    "badge": "Tentang SkyNet Solusindo",
+    "title": "Dedikasi Kami untuk Kesehatan Perangkat Komputasi Anda",
+    "intro": "SkyNet Solusindo adalah penyedia layanan spesialis perbaikan, pemeliharaan, dan peningkatan performa komputer dan laptop. Kami memahami bahwa komputer dan laptop adalah instrumen krusial bagi produktivitas, pekerjaan, dan studi Anda.",
+    "focusTitle": "Fokus Layanan Utama",
+    "focusDesc": "Kami memusatkan keahlian pada penanganan kerusakan perangkat keras (hardware) dan perangkat lunak (software) komputer desktop, PC rakitan, dan berbagai merek laptop.",
+    "commitmentTitle": "Komitmen Pengerjaan",
+    "commitmentDesc": "Kami mengedepankan ketelitian, transparansi langkah penanganan, serta pemilihan solusi yang tepat guna tanpa membebankan biaya yang tidak perlu.",
+    "approachTitle": "Pendekatan Berorientasi Pelanggan",
+    "approachDesc": "Setiap permasalahan selalu diawali dengan mendengarkan keluhan Anda secara seksama, melakukan pengecekan menyeluruh, dan mengomunikasikan estimasi biaya sebelum tindakan perbaikan dimulai."
+  },
+  "services": {
+    "badge": "Layanan Spesialis",
+    "title": "Solusi Lengkap Servis Komputer & Laptop",
+    "subtitle": "Kompilasi layanan perbaikan terarah untuk mengatasi masalah hardware, sistem operasi, dan performa komputasi Anda.",
+    "consultBtn": "Konsultasi Layanan Ini",
+    "priceNote": "* Biaya akhir ditentukan setelah pemeriksaan fisik dan diagnosis teknisi.",
+    "items": {
+      "laptopRepair": {
+        "title": "Servis & Perbaikan Laptop",
+        "description": "Perbaikan kendala laptop mati total, layar gelap, engsel patah, keyboard error, baterai drop, hingga penggantian port charger.",
+        "whatsapp": "Halo SkyNet Solusindo, saya ingin konsultasi mengenai servis dan perbaikan laptop."
+      },
+      "pcRepair": {
+        "title": "Servis Komputer & PC Desktop",
+        "description": "Penanganan PC no display, restart berulang, power supply rusak, motherboard troubleshooting, dan penggantian komponen PC rakitan maupun built-up.",
+        "whatsapp": "Halo SkyNet Solusindo, saya membutuhkan layanan perbaikan untuk komputer/PC desktop."
+      },
+      "osInstall": {
+        "title": "Instalasi Windows & Perangkat Lunak",
+        "description": "Pemasangan bersih (clean install) Windows atau Linux, aktivasi driver resmi, software produktivitas kerja, dan optimasi partisi sistem yang aman.",
+        "whatsapp": "Halo SkyNet Solusindo, saya ingin instalasi ulang sistem operasi dan konfigurasi software."
+      },
+      "upgrade": {
+        "title": "Upgrade RAM & SSD",
+        "description": "Peningkatan kapasitas memori RAM dan migrasi dari harddisk konvensional ke SSD NVMe/SATA berkecepatan tinggi untuk melipatgandakan responsivitas perangkat.",
+        "whatsapp": "Halo SkyNet Solusindo, saya ingin konsultasi upgrade RAM dan SSD untuk perangkat saya."
+      },
+      "virusRemoval": {
+        "title": "Pembersihan Virus & Malware",
+        "description": "Deteksi dan pembersihan tuntas adware, spyware, trojan, dan ransomware. Pemulihan file sistem yang disembunyikan serta pengamanan data penting.",
+        "whatsapp": "Halo SkyNet Solusindo, perangkat saya terindikasi terkena virus/malware dan butuh pembersihan."
+      },
+      "troubleshooting": {
+        "title": "Troubleshooting Hardware & Software",
+        "description": "Diagnosis mendalam untuk mengatasi Blue Screen of Death (BSOD), sistem hang, error boot, konflik driver, dan ketidakstabilan sistem.",
+        "whatsapp": "Halo SkyNet Solusindo, saya mengalami kendala teknis dan membutuhkan troubleshooting hardware/software."
+      },
+      "maintenance": {
+        "title": "Perawatan & Optimalisasi Komputer",
+        "description": "Pembersihan debu heatsink & kipas, penggantian thermal paste berkualitas tinggi pada prosesor dan GPU untuk menurunkan temperatur dan mencegah overheat.",
+        "whatsapp": "Halo SkyNet Solusindo, saya ingin melakukan perawatan rutin, ganti thermal paste, dan pembersihan laptop/PC."
+      }
+    }
+  },
+  "whyUs": {
+    "badge": "Mengapa Memilih Kami",
+    "title": "Prinsip Pelayanan yang Kami Junjung",
+    "subtitle": "Kenyamanan dan kepercayaan Anda adalah prioritas utama dalam setiap tahapan reparasi perangkat.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Konsultasi Sebelum Tindakan",
+        "description": "Diskusikan kendala perangkat Anda secara terbuka tanpa rasa cemas. Kami siap mendengar gejala awal sebelum tindakan fisik dilakukan."
+      },
+      {
+        "number": "02",
+        "title": "Estimasi Biaya Transparan",
+        "description": "Rincian biaya disampaikan dengan jelas di awal. Tidak ada biaya siluman atau penggantian komponen tanpa persetujuan Anda."
+      },
+      {
+        "number": "03",
+        "title": "Pemeriksaan Sesuai Keluhan",
+        "description": "Diagnosis perangkat difokuskan secara presisi pada gejala dan masalah yang Anda rasakan guna menghemat waktu dan biaya."
+      },
+      {
+        "number": "04",
+        "title": "Rekomendasi Tepat Guna",
+        "description": "Kami memberikan opsi solusi yang realistis dan proporsional sesuai kebutuhan harian dan anggaran yang Anda rencanakan."
+      },
+      {
+        "number": "05",
+        "title": "Komunikasi Jelas & Ramah",
+        "description": "Setiap penjelasan teknis disampaikan dengan bahasa yang lugas, mudah dipahami, serta pembaruan progres melalui WhatsApp resmi."
+      }
+    ]
+  },
+  "process": {
+    "badge": "Alur Kerja Terstandar",
+    "title": "Enam Langkah Perbaikan Perangkat",
+    "subtitle": "Alur penanganan yang teratur dan transparan dari awal konsultasi hingga serah terima perangkat kembali ke tangan Anda.",
+    "stepLabel": "Langkah {{step}}",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Konsultasi Awal",
+        "description": "Sampaikan gejala kerusakan atau kebutuhan upgrade Anda melalui formulir website atau chat WhatsApp langsung."
+      },
+      {
+        "step": "02",
+        "title": "Pemeriksaan Fisik & Diagnosis",
+        "description": "Perangkat diperiksa secara sistematis untuk mendeteksi akar penyebab masalah pada hardware maupun software."
+      },
+      {
+        "step": "03",
+        "title": "Penyusunan Estimasi Biaya",
+        "description": "Teknisi menyusun estimasi waktu pengerjaan dan rincian biaya yang transparan berdasarkan hasil diagnosa."
+      },
+      {
+        "step": "04",
+        "title": "Persetujuan Pelanggan",
+        "description": "Tindakan perbaikan hanya akan dimulai setelah Anda memahami dan menyetujui rincian estimasi yang kami ajukan."
+      },
+      {
+        "step": "05",
+        "title": "Proses Pengerjaan Teknis",
+        "description": "Perbaikan, penggantian sparepart, pembersihan, atau instalasi software dieksekusi dengan standar kehati-hatian tinggi."
+      },
+      {
+        "step": "06",
+        "title": "Pengujian & Serah Terima",
+        "description": "Perangkat diuji kestabilannya sebelum diserahkan kembali dalam kondisi prima dan siap digunakan kembali."
+      }
+    ]
+  },
+  "portfolio": {
+    "badge": "Dokumentasi Pekerjaan",
+    "title": "Studi Kasus & Penanganan Nyata",
+    "subtitle": "Berikut adalah dokumentasi alur teknis dan pemulihan performa perangkat yang kami tangani di SkyNet Solusindo.",
+    "filterAll": "Semua Kasus",
+    "viewDetails": "Lihat Dokumentasi Lengkap",
+    "closeModal": "Tutup",
+    "before": "Kondisi Awal / Kendala",
+    "after": "Hasil Tindakan Servis",
+    "consultCase": "Konsultasi Kasus Serupa",
+    "items": [
+      {
+        "id": "case-1",
+        "category": "laptop",
+        "categoryLabel": "Laptop Maintenance",
+        "title": "Pembersihan Thermal & Overheat Throttle Laptop Gaming",
+        "description": "Suhu CPU menyentuh 94°C saat multitasking dan kipas bersuara bising akibat debu menumpuk serta thermal paste lama yang mengeras.",
+        "before": "Laptop sering restart sendiri dan thermal throttling parah setelah 15 menit digunakan.",
+        "after": "Pembersihan radiator fan, repasting thermal paste konduktivitas tinggi, suhu turun stabil di 68°C pada beban kerja optimal.",
+        "tags": ["Overheating", "Repaste Thermal", "Deep Cleaning"],
+        "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "case-2",
+        "category": "upgrade",
+        "categoryLabel": "RAM & SSD Upgrade",
+        "title": "Migrasi HDD Lemot ke SSD NVMe & Penambahan RAM 16GB",
+        "description": "Laptop kantor dengan HDD 100% disk usage terus menerus, booting memakan waktu 4 menit dan sering not responding.",
+        "before": "Waktu booting 4 menit 10 detik, membuka aplikasi office sering freeze.",
+        "after": "Clone data ke SSD NVMe M.2, boot time terpangkas menjadi 11 detik dengan sistem yang sangat responsif.",
+        "tags": ["SSD NVMe", "Upgrade RAM", "Data Cloning"],
+        "image": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "case-3",
+        "category": "pc",
+        "categoryLabel": "Perbaikan PC",
+        "title": "Diagnosa PC Desktop No Display & Penggantian Power Supply",
+        "description": "Komputer desktop menyala tetapi monitor tetap hitam (no signal) setelah terjadi pemadaman listrik tiba-tiba.",
+        "before": "PC menyala lampu indikatornya namun tidak ada sinyal POST boot ke monitor.",
+        "after": "Ditemukan rel tegangan 12V PSU drop. Penggantian PSU bersertifikasi 80 Plus dan PC normal kembali.",
+        "tags": ["No Display", "PSU Diagnostic", "PC Desktop"],
+        "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "case-4",
+        "category": "software",
+        "categoryLabel": "Windows & Malware",
+        "title": "Pembersihan Spyware Adware & Clean Install Windows 11",
+        "description": "Laptop terinfeksi browser hijacker dan muncul popup iklan mencurigakan yang memperlambat browser secara ekstrem.",
+        "before": "Browser dialihkan otomatis ke situs berbahaya, penggunaan memori tinggi oleh proses tak dikenal.",
+        "after": "Backup data pelanggan dengan aman, instalasi ulang Windows bersih, konfigurasi driver resmi, sistem kembali ringan.",
+        "tags": ["Adware Removal", "Clean Install", "Driver Setup"],
+        "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
+      }
+    ]
+  },
+  "calculator": {
+    "badge": "Kalkulator Estimasi Biaya",
+    "title": "Perkirakan Kebutuhan Servis Anda",
+    "subtitle": "Pilih jenis perangkat dan layanan yang Anda perlukan untuk melihat perkiraan awal biaya perbaikan secara transparan.",
+    "deviceTitle": "1. Pilih Jenis Perangkat",
+    "serviceTitle": "2. Pilih Jenis Layanan Utama",
+    "addonsTitle": "3. Layanan Tambahan (Opsional)",
+    "summaryTitle": "Ringkasan Perkiraan Awal",
+    "selectedDevice": "Perangkat",
+    "selectedService": "Layanan Utama",
+    "selectedAddons": "Layanan Tambahan",
+    "baseEstimate": "Rentang Estimasi Awal",
+    "disclaimer": "PENTING: Angka ini merupakan perkiraan awal biaya jasa penanganan. Biaya akhir bergantung pada hasil pemeriksaan fisik, tingkat kesulitan kendala, serta harga suku cadang (sparepart) jika diperlukan penggantian.",
+    "whatsappBtn": "Konsultasikan Estimasi Ini ke WhatsApp",
+    "devices": {
+      "laptop": "Laptop / Notebook",
+      "pc": "Komputer / PC Desktop",
+      "aio": "All-in-One PC"
+    },
+    "services": {
+      "maintenance": {
+        "name": "Perawatan & Ganti Thermal Paste",
+        "range": "Rp 75.000 - Rp 150.000",
+        "desc": "Pembersihan debu kipas heatsink, pembersihan motherboard, dan repasting thermal paste prosesor."
+      },
+      "upgrade": {
+        "name": "Pemasangan / Upgrade SSD atau RAM",
+        "range": "Rp 50.000 - Rp 100.000*",
+        "desc": "Jasa pemasangan komponen, konfigurasi BIOS, dan pengujian memori (belum termasuk harga unit RAM/SSD)."
+      },
+      "os": {
+        "name": "Instal Ulang Sistem Operasi & Driver",
+        "range": "Rp 75.000 - Rp 120.000",
+        "desc": "Instalasi Windows/Linux, setup driver lengkap, update sistem, dan software pendukung produktivitas."
+      },
+      "virus": {
+        "name": "Pembersihan Virus & Malware",
+        "range": "Rp 60.000 - Rp 100.000",
+        "desc": "Pemindaian mendalam, sterilisasi file dari malware/spyware, dan pemulihan atribut folder tersembunyi."
+      },
+      "troubleshooting": {
+        "name": "Troubleshooting Komponen / BSOD",
+        "range": "Rp 75.000 - Rp 150.000",
+        "desc": "Diagnosis mendalam pelacakan kerusakan hardware atau konflik sistem software yang menyebabkan blue screen."
+      },
+      "repair": {
+        "name": "Perbaikan Kerusakan Fisik / Engsel / Port",
+        "range": "Rp 100.000 - Rp 250.000*",
+        "desc": "Rekondisi engsel laptop yang patah, perbaikan port daya longgar, atau penggantian tombol power."
+      }
+    },
+    "addons": {
+      "backup": {
+        "name": "Backup Data Cadangan (hingga 50GB)",
+        "price": "+ Rp 35.000"
+      },
+      "express": {
+        "name": "Penanganan Prioritas / Cepat",
+        "price": "+ Rp 50.000"
+      },
+      "cleaning": {
+        "name": "Pembersihan Eksterior & Layar",
+        "price": "+ Rp 25.000"
+      }
+    }
+  },
+  "faq": {
+    "badge": "Pertanyaan Umum",
+    "title": "Hal yang Sering Ditanyakan",
+    "subtitle": "Temukan jawaban cepat terkait prosedur, estimasi, dan komitmen layanan servis kami.",
+    "items": [
+      {
+        "question": "Apakah saya bisa konsultasi terlebih dahulu sebelum memutuskan servis?",
+        "answer": "Tentu saja. Anda dapat menghubungi kami melalui WhatsApp untuk menyampaikan keluhan perangkat, gejala yang dialami, dan berdiskusi mengenai kemungkinan solusi serta perkiraan biayanya tanpa ada paksaan untuk langsung melakukan perbaikan."
+      },
+      {
+        "question": "Berapa lama waktu yang dibutuhkan untuk pemeriksaan dan perbaikan?",
+        "answer": "Pemeriksaan awal umumnya membutuhkan waktu 15 hingga 60 menit. Untuk perbaikan standar seperti instalasi ulang OS, ganti thermal paste, atau upgrade RAM/SSD biasanya selesai di hari yang sama. Untuk kendala komponen kompleks, teknisi akan memberikan estimasi waktu setelah diagnosis selesai."
+      },
+      {
+        "question": "Apakah data pribadi saya aman saat laptop/komputer diservis?",
+        "answer": "Keamanan dan kerahasiaan data pelanggan adalah prinsip utama kami. Kami tidak mengakses file pribadi di luar kebutuhan teknis perbaikan. Untuk perbaikan yang melibatkan sistem penyimpanan, kami selalu menginformasikan opsi backup data terlebih dahulu."
+      },
+      {
+        "question": "Bagaimana ketentuan penentuan biaya perbaikan?",
+        "answer": "Kami selalu menginformasikan estimasi biaya perbaikan dan harga sparepart (jika ada penggantian) kepada Anda terlebih dahulu. Pengerjaan teknis hanya dimulai setelah Anda memberikan persetujuan."
+      },
+      {
+        "question": "Apakah SkyNet Solusindo melayani upgrade RAM dan SSD untuk semua merk laptop?",
+        "answer": "Kami melayani upgrade untuk berbagai merk seperti Asus, Acer, Lenovo, HP, Dell, MSI, dan lainnya, selama perangkat memiliki slot ekspansi yang kompatibel. Kami akan mengecek jenis soket (DDR4/DDR5, SATA/NVMe) agar part yang dipasang presisi."
+      },
+      {
+        "question": "Bagaimana jika setelah diperiksa perangkat saya tidak jadi diservis?",
+        "answer": "Jika setelah diagnosis Anda memutuskan untuk tidak melanjutkan perbaikan, perangkat akan kami kembalikan dalam kondisi semula dengan penjelasan jujur mengenai status kerusakannya."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Hubungi Kami",
+    "title": "Konsultasi & Reservasi Jadwal Servis",
+    "subtitle": "Kirimkan detail kendala perangkat Anda melalui formulir di bawah ini atau kunjungi lokasi workshop kami di Surakarta.",
+    "infoTitle": "Informasi Workshop",
+    "companyName": "SkyNet Solusindo",
+    "businessType": "Layanan servis, pemeliharaan, dan optimalisasi komputer & laptop.",
+    "addressTitle": "Alamat Lengkap",
+    "address": "Jl. Digital Nusantara No. 18, Kelurahan Manahan, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah 57139",
+    "mapsBtn": "Buka di Google Maps",
+    "waTitle": "WhatsApp Resmi",
+    "waNumber": "+62 858-6814-0539",
+    "waDirectBtn": "Chat WhatsApp Langsung",
+    "hoursTitle": "Jam Layanan",
+    "hours": "Senin - Sabtu: 09:00 - 18:00 WIB (Minggu: Dengan Janji Temu)",
+    "formTitle": "Formulir Konsultasi & Reservasi",
+    "formSubtitle": "Isi rincian di bawah ini. Data Anda akan langsung dikompilasi secara rapi menjadi pesan WhatsApp resmi ke nomor teknisi kami.",
+    "nameLabel": "Nama Lengkap",
+    "namePlaceholder": "Masukkan nama Anda",
+    "phoneLabel": "Nomor WhatsApp",
+    "phonePlaceholder": "Contoh: 081234567890",
+    "deviceLabel": "Kategori & Model Perangkat",
+    "devicePlaceholder": "Contoh: Laptop Asus VivoBook 14 / PC Rakitan Core i5",
+    "serviceLabel": "Layanan yang Dibutuhkan",
+    "servicePlaceholder": "Pilih jenis layanan...",
+    "serviceOptions": {
+      "laptop": "Servis / Perbaikan Laptop",
+      "pc": "Servis Komputer / PC Desktop",
+      "upgrade": "Upgrade RAM & SSD",
+      "os": "Instalasi Windows & Software",
+      "virus": "Pembersihan Virus & Malware",
+      "thermal": "Perawatan Thermal Paste & Cleaning",
+      "troubleshoot": "Troubleshooting BSOD / Hardware"
+    },
+    "issueLabel": "Uraian Keluhan / Gejala Kendala",
+    "issuePlaceholder": "Jelaskan apa yang terjadi (misal: sering blue screen, kipas sangat bising, booting lambat)...",
+    "submitBtn": "Kompilasi & Kirim ke WhatsApp",
+    "submitting": "Menyiapkan pesan...",
+    "disclaimer": "Catatan: Formulir ini akan menyusun pesan rapi untuk dikirimkan langsung melalui aplikasi WhatsApp ke teknisi resmi SkyNet Solusindo.",
+    "errors": {
+      "name": "Nama lengkap wajib diisi.",
+      "phone": "Nomor WhatsApp valid wajib diisi (minimal 9 digit).",
+      "device": "Tipe/model perangkat wajib diisi.",
+      "service": "Pilih layanan yang Anda perlukan.",
+      "issue": "Uraian kendala wajib diisi minimal 10 karakter."
+    }
+  },
+  "footer": {
+    "companyDesc": "Jasa servis, perbaikan, pemeliharaan, dan peningkatan performa komputer dan laptop terpercaya di Surakarta. Mengedepankan diagnosis akurat dan biaya yang transparan.",
+    "quickLinks": "Navigasi Cepat",
+    "servicesTitle": "Layanan Perbaikan",
+    "contactTitle": "Kontak Workshop",
+    "officialWa": "WA Resmi: +62 858-6814-0539",
+    "backToTop": "Kembali ke atas",
+    "rights": "Hak Cipta Dilindungi Undang-Undang."
+  }
+}
