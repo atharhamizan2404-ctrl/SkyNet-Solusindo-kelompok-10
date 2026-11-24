@@ -51,11 +51,11 @@ Website resmi perusahaan jasa servis, perawatan, dan peningkatan performa komput
 
 8. **Integrasi WhatsApp & Kontak Lengkap**
    - Nomor WhatsApp resmi: `+62 858-6814-0539` (https://wa.me/6285868140539).
-   - Alamat workshop: *Jl. Digital Nusantara No. 18, Kelurahan Manahan, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah 57139*.
+   - Alamat workshop: *Jl. Digital Nusantara No. 18 , Kelurahan Manahan, Kecamatan Banjarsari, Kota Surakarta, Jawa Tengah 57139*.
    - Tombol pencarian Google Maps resmi berbasis alamat.
    - Formulir konsultasi interaktif dengan validasi input yang otomatis merangkum pesan ke WhatsApp.
 
----
+----
 
 ## 🛠️ Teknologi yang Digunakan
 
