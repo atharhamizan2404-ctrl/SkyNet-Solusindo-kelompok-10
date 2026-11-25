@@ -170,7 +170,7 @@ export const PortfolioSection: React.FC = () => {
                 </div>
 
                 {/* Content */}
-                <div className="p-7">
+                <div className="p-5 sm:p-7">
                   <h3 className="text-xl font-bold text-[#171717] dark:text-[#F4F0E8] mb-3 group-hover:text-[#C47745] transition-colors leading-snug">
                     {c.title}
                   </h3>

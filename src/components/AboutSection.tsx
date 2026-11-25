@@ -49,7 +49,7 @@ export const AboutSection: React.FC = () => {
             viewport={{ once: true, margin: '-40px' }}
             transition={{ duration: 0.65, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="p-8 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial group"
+            className="p-6 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial group"
           >
             <div className="w-12 h-12 rounded-2xl bg-[#C47745]/10 text-[#C47745] flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110">
               <Laptop className="w-6 h-6" />
@@ -69,7 +69,7 @@ export const AboutSection: React.FC = () => {
             viewport={{ once: true, margin: '-40px' }}
             transition={{ duration: 0.65, delay: 0.22, ease: [0.16, 1, 0.3, 1] }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="p-8 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial group"
+            className="p-6 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial group"
           >
             <div className="w-12 h-12 rounded-2xl bg-[#C47745]/10 text-[#C47745] flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110">
               <Wrench className="w-6 h-6" />
@@ -89,7 +89,7 @@ export const AboutSection: React.FC = () => {
             viewport={{ once: true, margin: '-40px' }}
             transition={{ duration: 0.65, delay: 0.34, ease: [0.16, 1, 0.3, 1] }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="p-8 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial group"
+            className="p-6 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial group"
           >
             <div className="w-12 h-12 rounded-2xl bg-[#C47745]/10 text-[#C47745] flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110">
               <HeartHandshake className="w-6 h-6" />

@@ -96,7 +96,7 @@ export const WorkProcessSection: React.FC = () => {
               viewport={{ once: true, margin: '-30px' }}
               transition={{ duration: 0.6, delay: (idx % 3) * 0.12, ease: [0.16, 1, 0.3, 1] }}
               whileHover={{ y: -5, transition: { duration: 0.22 } }}
-              className="p-7 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm card-editorial flex flex-col justify-between group"
+              className="p-5 sm:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm card-editorial flex flex-col justify-between group"
             >
               <div>
                 <div className="flex items-center justify-between mb-5">

@@ -127,7 +127,7 @@ Mohon informasi jadwal penanganan dan tindak lanjutnya. Terima kasih.`;
             transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5 space-y-6"
           >
-            <div className="p-8 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
+            <div className="p-5 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
               <h3 className="text-xl font-bold text-[#171717] dark:text-[#F4F0E8] mb-2">
                 {t('contact.companyName')}
               </h3>
@@ -214,7 +214,7 @@ Mohon informasi jadwal penanganan dan tindak lanjutnya. Terima kasih.`;
             transition={{ duration: 0.65, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-7"
           >
-            <div className="p-8 sm:p-10 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
+            <div className="p-5 sm:p-10 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
               <h3 className="text-2xl font-bold text-[#171717] dark:text-[#F4F0E8] mb-2 font-serif">
                 {t('contact.formTitle')}
               </h3>

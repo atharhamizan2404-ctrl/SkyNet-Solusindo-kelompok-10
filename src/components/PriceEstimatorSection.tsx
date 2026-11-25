@@ -256,7 +256,7 @@ Mohon informasi ketersediaan jadwal diagnosa langsung dan konfirmasi estimasi un
           >
             
             {/* Step 1: Device Switcher (Laptop vs PC) */}
-            <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
+            <div className="p-4 sm:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
               <div className="flex items-center justify-between mb-4">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#C47745]">
                   {isEn ? 'Step 1' : 'Langkah 1'}
@@ -313,7 +313,7 @@ Mohon informasi ketersediaan jadwal diagnosa langsung dan konfirmasi estimasi un
             </div>
 
             {/* Step 2: Complexity / Condition Tier */}
-            <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
+            <div className="p-4 sm:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
               <div className="flex items-center justify-between mb-2">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#C47745]">
                   {isEn ? 'Step 2' : 'Langkah 2'}
@@ -358,7 +358,7 @@ Mohon informasi ketersediaan jadwal diagnosa langsung dan konfirmasi estimasi un
             </div>
 
             {/* Step 3: Multi-select Service Catalog */}
-            <div className="p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
+            <div className="p-4 sm:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm">
               <div className="flex items-center justify-between mb-2">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#C47745]">
                   {isEn ? 'Step 3' : 'Langkah 3'}
@@ -494,7 +494,7 @@ Mohon informasi ketersediaan jadwal diagnosa langsung dan konfirmasi estimasi un
             transition={{ duration: 0.65, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5 sticky top-28"
           >
-            <div className="p-7 sm:p-8 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
+            <div className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
               
               <div className="flex items-center justify-between pb-4 border-b border-[#E2DACD] dark:border-[#2A2A2A] mb-5">
                 <div className="flex items-center gap-2">

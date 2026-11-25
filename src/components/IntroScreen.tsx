@@ -61,7 +61,7 @@ export const IntroScreen: React.FC<IntroScreenProps> = ({ onComplete }) => {
               <img
                 src={skynetLogo}
                 alt="SkyNet Solusindo"
-                className="h-20 sm:h-24 md:h-28 w-auto max-w-[260px] sm:max-w-[320px] md:max-w-[360px] object-contain drop-shadow-md"
+                className="h-16 sm:h-24 md:h-28 w-auto max-w-[220px] sm:max-w-[320px] md:max-w-[360px] object-contain drop-shadow-md"
                 loading="eager"
               />
             </div>

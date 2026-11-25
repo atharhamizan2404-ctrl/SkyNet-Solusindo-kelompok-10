@@ -82,7 +82,7 @@ export const AdvantagesSection: React.FC = () => {
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.6, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
               whileHover={{ y: -5, transition: { duration: 0.22 } }}
-              className={`p-7 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial flex flex-col justify-between group ${idx === 4 ? 'md:col-span-2 lg:col-span-1' : ''
+              className={`p-5 sm:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] card-editorial flex flex-col justify-between group ${idx === 4 ? 'md:col-span-2 lg:col-span-1' : ''
                 }`}
             >
               <div>

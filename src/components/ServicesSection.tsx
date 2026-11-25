@@ -111,7 +111,7 @@ export const ServicesSection: React.FC = () => {
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.6, delay: (index % 3) * 0.12, ease: [0.16, 1, 0.3, 1] }}
               whileHover={{ y: -6, transition: { duration: 0.22 } }}
-              className="p-7 rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm card-editorial flex flex-col justify-between group"
+              className="p-5 sm:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm card-editorial flex flex-col justify-between group"
             >
               <div>
                 <div className="w-12 h-12 rounded-2xl bg-[#C47745]/10 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
