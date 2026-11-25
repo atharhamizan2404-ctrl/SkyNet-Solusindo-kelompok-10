@@ -158,85 +158,179 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ isIntroComplete = true
             initial="hidden"
             animate={isIntroComplete ? "visible" : "hidden"}
             style={{ y: cardScrollY, opacity: cardScrollOpacity }}
-            className="lg:col-span-5 relative flex items-center justify-center will-change-transform"
+            className="lg:col-span-5 relative flex items-center justify-center will-change-transform w-full mt-4 lg:mt-0"
           >
-            <div className="relative w-full max-w-[420px] sm:max-w-[460px] p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#171717] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
+            <div className="relative w-full max-w-full sm:max-w-[440px] md:max-w-[480px] lg:max-w-[460px] p-4 xs:p-5 sm:p-6 md:p-7 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#171717] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
               
               {/* Header Info */}
-              <div className="flex items-center justify-between pb-4 border-b border-[#E2DACD] dark:border-[#2A2A2A] mb-5">
-                <div className="flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-[#C47745]" />
-                  <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#171717] dark:text-[#F4F0E8]">
+              <div className="flex items-center justify-between gap-2 pb-3 md:pb-4 border-b border-[#E2DACD] dark:border-[#2A2A2A] mb-3.5 md:mb-5">
+                <div className="flex items-center gap-2 min-w-0">
+                  <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-[#C47745] shrink-0 animate-pulse" />
+                  <span className="text-[11px] sm:text-xs font-mono font-semibold uppercase tracking-wider text-[#171717] dark:text-[#F4F0E8] truncate">
                     Hardware Diagnostics
                   </span>
                 </div>
-                <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-[#C47745]/10 text-[#C47745] font-medium">
+                <span className="shrink-0 text-[10px] md:text-[11px] font-mono px-2 py-0.5 rounded bg-[#C47745]/10 text-[#C47745] font-medium border border-[#C47745]/20">
                   SkyNet Lab
                 </span>
               </div>
 
               {/* Hardware Diagnostic Cards Grid */}
-              <div className="space-y-3">
-                <div className="p-3.5 rounded-2xl bg-[#F4F0E8] dark:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-2 rounded-xl bg-white dark:bg-[#171717] text-[#C47745]">
-                      <Laptop className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8]">
-                        Laptop & Notebook Care
+              <div className="space-y-2.5 xs:space-y-3 md:space-y-3">
+                {/* Item 1: Laptop Care */}
+                <div className="p-3 xs:p-3.5 md:p-3.5 rounded-xl xs:rounded-2xl bg-[#F4F0E8] dark:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] transition-all duration-200">
+                  {/* Desktop Layout (md+) */}
+                  <div className="hidden md:flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <div className="p-2 rounded-xl bg-white dark:bg-[#171717] text-[#C47745]">
+                        <Laptop className="w-4 h-4" />
                       </div>
-                      <div className="text-[11px] text-[#77736D] dark:text-[#9A968F]">
-                        Motherboard & Physical Maintenance
+                      <div>
+                        <div className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8]">
+                          Laptop & Notebook Care
+                        </div>
+                        <div className="text-[11px] text-[#77736D] dark:text-[#9A968F]">
+                          Motherboard & Physical Maintenance
+                        </div>
                       </div>
                     </div>
+                    <span className="text-[10px] font-mono font-medium text-[#C47745]">Ready</span>
                   </div>
-                  <span className="text-[10px] font-mono font-medium text-[#C47745]">Ready</span>
+
+                  {/* Mobile Layout (< md) */}
+                  <div className="md:hidden flex flex-col gap-1.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="p-1.5 rounded-lg bg-white dark:bg-[#171717] text-[#C47745] shrink-0 shadow-sm">
+                          <Laptop className="w-4 h-4" />
+                        </div>
+                        <span className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8] truncate">
+                          Laptop & Notebook Care
+                        </span>
+                      </div>
+                      <span className="shrink-0 inline-flex items-center gap-1 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-[#C47745]/15 text-[#C47745] border border-[#C47745]/25">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#C47745]" />
+                        Ready
+                      </span>
+                    </div>
+                    <p className="pl-8 text-[11px] text-[#77736D] dark:text-[#9A968F] leading-tight">
+                      Motherboard & Physical Maintenance
+                    </p>
+                  </div>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-[#F4F0E8] dark:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-2 rounded-xl bg-white dark:bg-[#171717] text-[#C47745]">
-                      <HardDrive className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8]">
-                        High-Speed SSD Migration
+                {/* Item 2: High-Speed SSD Migration */}
+                <div className="p-3 xs:p-3.5 md:p-3.5 rounded-xl xs:rounded-2xl bg-[#F4F0E8] dark:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] transition-all duration-200">
+                  {/* Desktop Layout (md+) */}
+                  <div className="hidden md:flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <div className="p-2 rounded-xl bg-white dark:bg-[#171717] text-[#C47745]">
+                        <HardDrive className="w-4 h-4" />
                       </div>
-                      <div className="text-[11px] text-[#77736D] dark:text-[#9A968F]">
-                        NVMe M.2 / SATA III Fast Read
+                      <div>
+                        <div className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8]">
+                          High-Speed SSD Migration
+                        </div>
+                        <div className="text-[11px] text-[#77736D] dark:text-[#9A968F]">
+                          NVMe M.2 / SATA III Fast Read
+                        </div>
                       </div>
                     </div>
+                    <span className="text-[10px] font-mono font-medium text-emerald-600 dark:text-emerald-400">Optimal</span>
                   </div>
-                  <span className="text-[10px] font-mono font-medium text-emerald-600 dark:text-emerald-400">Optimal</span>
+
+                  {/* Mobile Layout (< md) */}
+                  <div className="md:hidden flex flex-col gap-1.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="p-1.5 rounded-lg bg-white dark:bg-[#171717] text-[#C47745] shrink-0 shadow-sm">
+                          <HardDrive className="w-4 h-4" />
+                        </div>
+                        <span className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8] truncate">
+                          High-Speed SSD Migration
+                        </span>
+                      </div>
+                      <span className="shrink-0 inline-flex items-center gap-1 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                        Optimal
+                      </span>
+                    </div>
+                    <p className="pl-8 text-[11px] text-[#77736D] dark:text-[#9A968F] leading-tight">
+                      NVMe M.2 / SATA III Fast Read
+                    </p>
+                  </div>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-[#F4F0E8] dark:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-2 rounded-xl bg-white dark:bg-[#171717] text-[#C47745]">
-                      <Cpu className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8]">
-                        Thermal Paste Repasting
+                {/* Item 3: Thermal Paste Repasting */}
+                <div className="p-3 xs:p-3.5 md:p-3.5 rounded-xl xs:rounded-2xl bg-[#F4F0E8] dark:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] transition-all duration-200">
+                  {/* Desktop Layout (md+) */}
+                  <div className="hidden md:flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <div className="p-2 rounded-xl bg-white dark:bg-[#171717] text-[#C47745]">
+                        <Cpu className="w-4 h-4" />
                       </div>
-                      <div className="text-[11px] text-[#77736D] dark:text-[#9A968F]">
-                        High Conductivity CPU/GPU Cooling
+                      <div>
+                        <div className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8]">
+                          Thermal Paste Repasting
+                        </div>
+                        <div className="text-[11px] text-[#77736D] dark:text-[#9A968F]">
+                          High Conductivity CPU/GPU Cooling
+                        </div>
                       </div>
                     </div>
+                    <span className="text-[10px] font-mono font-medium text-[#C47745]">Protected</span>
                   </div>
-                  <span className="text-[10px] font-mono font-medium text-[#C47745]">Protected</span>
+
+                  {/* Mobile Layout (< md) */}
+                  <div className="md:hidden flex flex-col gap-1.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="p-1.5 rounded-lg bg-white dark:bg-[#171717] text-[#C47745] shrink-0 shadow-sm">
+                          <Cpu className="w-4 h-4" />
+                        </div>
+                        <span className="text-xs font-bold text-[#171717] dark:text-[#F4F0E8] truncate">
+                          Thermal Paste Repasting
+                        </span>
+                      </div>
+                      <span className="shrink-0 inline-flex items-center gap-1 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-[#C47745]/15 text-[#C47745] border border-[#C47745]/25">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#C47745]" />
+                        Protected
+                      </span>
+                    </div>
+                    <p className="pl-8 text-[11px] text-[#77736D] dark:text-[#9A968F] leading-tight">
+                      High Conductivity CPU/GPU Cooling
+                    </p>
+                  </div>
                 </div>
               </div>
 
               {/* Bottom Quick Callout */}
-              <div className="mt-5 pt-4 border-t border-[#E2DACD] dark:border-[#2A2A2A] flex items-center justify-between text-xs text-[#77736D] dark:text-[#9A968F]">
-                <div className="flex items-center gap-1.5 font-mono">
-                  <ShieldCheck className="w-3.5 h-3.5 text-[#C47745]" />
-                  <span>Surakarta Workshop</span>
+              <div className="mt-3.5 md:mt-5 pt-3 md:pt-4 border-t border-[#E2DACD] dark:border-[#2A2A2A]">
+                {/* Mobile View (< md) */}
+                <div className="md:hidden flex flex-col xs:flex-row xs:items-center justify-between gap-2 text-[11px] font-mono text-[#77736D] dark:text-[#9A968F]">
+                  <div className="flex items-center gap-1.5 min-w-0">
+                    <ShieldCheck className="w-3.5 h-3.5 text-[#C47745] shrink-0" />
+                    <span className="truncate">Surakarta Workshop</span>
+                  </div>
+                  <a
+                    href="https://wa.me/6285868140539"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-[#C47745] font-semibold hover:underline inline-flex items-center gap-1 shrink-0"
+                  >
+                    <span>WA: 0858-6814-0539</span>
+                  </a>
                 </div>
-                <div className="font-mono text-[#C47745] font-semibold">
-                  WA: 0858-6814-0539
+
+                {/* Desktop View (md+) - Exact original preserved */}
+                <div className="hidden md:flex items-center justify-between text-xs text-[#77736D] dark:text-[#9A968F]">
+                  <div className="flex items-center gap-1.5 font-mono">
+                    <ShieldCheck className="w-3.5 h-3.5 text-[#C47745]" />
+                    <span>Surakarta Workshop</span>
+                  </div>
+                  <div className="font-mono text-[#C47745] font-semibold">
+                    WA: 0858-6814-0539
+                  </div>
                 </div>
               </div>
 

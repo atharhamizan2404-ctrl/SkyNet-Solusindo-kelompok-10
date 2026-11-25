@@ -20,7 +20,7 @@ export const Footer: React.FC = () => {
   return (
     <footer className="bg-[#101010] text-[#F4F0E8] border-t border-[#2A2A2A] pt-16 pb-12 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Main Footer Grid with Gentle Reveal */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -29,7 +29,7 @@ export const Footer: React.FC = () => {
           transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#2A2A2A]"
         >
-          
+
           {/* Brand Info */}
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
                 />
               </div>
             </div>
-            
+
             <p className="text-xs text-[#9A968F] leading-relaxed max-w-sm">
               {t('footer.companyDesc')}
             </p>
@@ -53,7 +53,7 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center gap-2">
                 <MessageSquare className="w-3.5 h-3.5 text-[#C47745]" />
-                <span>WA Resmi: +62 858-6814-0539</span>
+                <span>{t('footer.officialWa')}</span>
               </div>
             </div>
           </div>
@@ -145,13 +145,13 @@ export const Footer: React.FC = () => {
               {t('footer.servicesTitle')}
             </h4>
             <ul className="space-y-2 text-xs text-[#9A968F]">
-              <li>Servis & Perbaikan Laptop</li>
-              <li>Servis Komputer & PC Desktop</li>
-              <li>Upgrade RAM & SSD NVMe/SATA</li>
-              <li>Instalasi Windows & Software</li>
-              <li>Pembersihan Virus & Malware</li>
-              <li>Troubleshooting Hardware & BSOD</li>
-              <li>Perawatan Thermal Paste & Cleaning</li>
+              <li>{t('services.items.laptopRepair.title')}</li>
+              <li>{t('services.items.pcRepair.title')}</li>
+              <li>{t('services.items.upgrade.title')}</li>
+              <li>{t('services.items.osInstall.title')}</li>
+              <li>{t('services.items.virusRemoval.title')}</li>
+              <li>{t('services.items.troubleshooting.title')}</li>
+              <li>{t('services.items.maintenance.title')}</li>
             </ul>
           </div>
 
@@ -162,13 +162,13 @@ export const Footer: React.FC = () => {
           <div>
             © {new Date().getFullYear()} SkyNet Solusindo. {t('footer.rights')}
           </div>
-          
+
           <button
             type="button"
             onClick={scrollToTop}
             className="inline-flex items-center gap-2 text-xs text-[#9A968F] hover:text-[#C47745] transition-colors"
           >
-            <span>Kembali ke atas</span>
+            <span>{t('footer.backToTop')}</span>
             <ArrowUp className="w-3.5 h-3.5" />
           </button>
         </div>

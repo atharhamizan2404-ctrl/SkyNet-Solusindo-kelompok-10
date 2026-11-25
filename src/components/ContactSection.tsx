@@ -299,13 +299,13 @@ Mohon informasi jadwal penanganan dan tindak lanjutnya. Terima kasih.`;
                         }`}
                     >
                       <option value="">{t('contact.servicePlaceholder')}</option>
-                      <option value="Servis Laptop">Servis / Perbaikan Laptop</option>
-                      <option value="Servis PC Desktop">Servis Komputer / PC Desktop</option>
-                      <option value="Upgrade RAM & SSD">Upgrade RAM & SSD</option>
-                      <option value="Instalasi Windows/OS">Instalasi Windows & Software</option>
-                      <option value="Pembersihan Virus">Pembersihan Virus & Malware</option>
-                      <option value="Perawatan Thermal & Debu">Perawatan Thermal Paste & Cleaning</option>
-                      <option value="Troubleshooting Umum">Troubleshooting BSOD / Hardware</option>
+                      <option value={t('contact.serviceOptions.laptop')}>{t('contact.serviceOptions.laptop')}</option>
+                      <option value={t('contact.serviceOptions.pc')}>{t('contact.serviceOptions.pc')}</option>
+                      <option value={t('contact.serviceOptions.upgrade')}>{t('contact.serviceOptions.upgrade')}</option>
+                      <option value={t('contact.serviceOptions.os')}>{t('contact.serviceOptions.os')}</option>
+                      <option value={t('contact.serviceOptions.virus')}>{t('contact.serviceOptions.virus')}</option>
+                      <option value={t('contact.serviceOptions.thermal')}>{t('contact.serviceOptions.thermal')}</option>
+                      <option value={t('contact.serviceOptions.troubleshoot')}>{t('contact.serviceOptions.troubleshoot')}</option>
                     </select>
                     {errors.service && (
                       <p className="text-[11px] text-rose-500 mt-1 flex items-center gap-1">
