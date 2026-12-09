@@ -34,7 +34,7 @@ export const App: React.FC = () => {
       {/* Intro Screen (shows once per session, 800-1100ms) */}
       <IntroScreen onComplete={() => setIsIntroComplete(true)} />
 
-      <div className="min-h-screen flex flex-col bg-[#F4F0E8] dark:bg-[#101010] text-[#171717] dark:text-[#F4F0E8] transition-colors duration-200 overflow-x-hidden">
+      <div className="min-h-screen flex flex-col bg-[#F4F0E8] dark:bg-[#101010] text-[#171717] dark:text-[#F4F0E8] transition-colors duration-200 overflow-x-clip">
         <Navbar />
         <main className="flex-1">
           {/* 1. Hero with entrance coordinated after intro */}

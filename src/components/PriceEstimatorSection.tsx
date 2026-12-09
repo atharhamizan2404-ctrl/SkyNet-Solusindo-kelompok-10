@@ -492,9 +492,9 @@ Mohon informasi ketersediaan jadwal diagnosa langsung dan konfirmasi estimasi un
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-40px' }}
             transition={{ duration: 0.65, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-5 sticky top-28"
+            className="lg:col-span-5 lg:sticky lg:top-24 self-start"
           >
-            <div className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg">
+            <div className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl bg-white dark:bg-[#1A1A1A] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto">
               
               <div className="flex items-center justify-between pb-4 border-b border-[#E2DACD] dark:border-[#2A2A2A] mb-5">
                 <div className="flex items-center gap-2">
@@ -511,7 +511,7 @@ Mohon informasi ketersediaan jadwal diagnosa langsung dan konfirmasi estimasi un
               </div>
 
               {/* Itemized List */}
-              <div className="space-y-3 mb-5 max-h-[320px] overflow-y-auto pr-1">
+              <div className="space-y-3 mb-5 max-h-[260px] xl:max-h-[300px] overflow-y-auto pr-1">
                 {calculation.selectedItems.map((item) => (
                   <div
                     key={item.service.id}

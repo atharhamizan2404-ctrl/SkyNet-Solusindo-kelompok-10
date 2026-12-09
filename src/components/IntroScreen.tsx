@@ -18,15 +18,15 @@ export const IntroScreen: React.FC<IntroScreenProps> = ({ onComplete }) => {
       return;
     }
 
-    // Target duration: ~1050ms for a refined, premium entrance
+    // Target duration: ~1300ms for a refined, deliberate entrance without feeling slow
     const timer = setTimeout(() => {
       setIsVisible(false);
       sessionStorage.setItem('skynet_intro_seen', 'true');
-      // Allow exit transition to complete before triggering hero
+      // Allow exit transition to progress smoothly before triggering hero
       setTimeout(() => {
         onComplete();
-      }, 450);
-    }, 1050);
+      }, 380);
+    }, 1300);
 
     return () => clearTimeout(timer);
   }, [onComplete]);
@@ -37,7 +37,7 @@ export const IntroScreen: React.FC<IntroScreenProps> = ({ onComplete }) => {
         <motion.div
           key="intro-screen"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] } }}
+          exit={{ opacity: 0, transition: { duration: 0.55, ease: [0.16, 1, 0.3, 1] } }}
           className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#101010] text-[#F4F0E8] select-none px-4"
         >
           {/* Subtle warm copper ambient background aura */}
@@ -80,7 +80,7 @@ export const IntroScreen: React.FC<IntroScreenProps> = ({ onComplete }) => {
             <motion.div
               initial={{ width: 0, opacity: 0 }}
               animate={{ width: 56, opacity: 1 }}
-              transition={{ delay: 0.35, duration: 0.45 }}
+              transition={{ delay: 0.3, duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
               className="h-[2px] bg-[#C47745] mt-3 rounded-full"
             />
           </motion.div>
