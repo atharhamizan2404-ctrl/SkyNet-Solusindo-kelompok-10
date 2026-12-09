@@ -85,13 +85,29 @@ export const Navbar: React.FC = () => {
   };
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,border-color,padding,box-shadow] duration-300 ease-out ${
-        isScrolled
-          ? 'bg-[#F4F0E8]/90 dark:bg-[#101010]/90 backdrop-blur-md border-b border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm py-2.5'
-          : 'bg-transparent border-b border-transparent py-3.5 sm:py-4'
-      }`}
-    >
+    <>
+      {/* Subtle Backdrop when Smartphone Dropdown is Open */}
+      <AnimatePresence>
+        {mobileMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setMobileMenuOpen(false)}
+            className="fixed inset-0 z-40 bg-black/25 dark:bg-black/50 backdrop-blur-[2px] lg:hidden"
+            aria-hidden="true"
+          />
+        )}
+      </AnimatePresence>
+
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,border-color,padding,box-shadow] duration-300 ease-out ${
+          isScrolled
+            ? 'bg-[#F4F0E8]/90 dark:bg-[#101010]/90 backdrop-blur-md border-b border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-sm py-2.5'
+            : 'bg-transparent border-b border-transparent py-3.5 sm:py-4'
+        }`}
+      >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-3">
           {/* Brand Logo */}
@@ -173,62 +189,104 @@ export const Navbar: React.FC = () => {
             <button
               onClick={() => setMobileMenuOpen((prev) => !prev)}
               type="button"
-              className="p-2 rounded-xl text-[#171717] dark:text-[#F4F0E8] bg-white/70 dark:bg-[#171717] hover:bg-[#EFE9DF] dark:hover:bg-[#1F1F1F] border border-[#E2DACD] dark:border-[#2A2A2A] transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C47745]"
+              className={`w-10 h-10 inline-flex items-center justify-center rounded-xl border transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C47745] active:scale-95 ${
+                mobileMenuOpen
+                  ? 'bg-[#C47745]/15 text-[#C47745] border-[#C47745]/50'
+                  : 'text-[#171717] dark:text-[#F4F0E8] bg-white/80 dark:bg-[#171717] hover:bg-[#EFE9DF] dark:hover:bg-[#1F1F1F] border-[#E2DACD] dark:border-[#2A2A2A]'
+              }`}
               aria-label="Toggle navigation menu"
               aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-nav-dropdown"
             >
-              {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+              <AnimatePresence mode="wait" initial={false}>
+                {mobileMenuOpen ? (
+                  <motion.span
+                    key="close-icon"
+                    initial={{ opacity: 0, rotate: -90, scale: 0.8 }}
+                    animate={{ opacity: 1, rotate: 0, scale: 1 }}
+                    exit={{ opacity: 0, rotate: 90, scale: 0.8 }}
+                    transition={{ duration: 0.16 }}
+                    className="inline-flex"
+                  >
+                    <X className="w-5 h-5" />
+                  </motion.span>
+                ) : (
+                  <motion.span
+                    key="menu-icon"
+                    initial={{ opacity: 0, rotate: 90, scale: 0.8 }}
+                    animate={{ opacity: 1, rotate: 0, scale: 1 }}
+                    exit={{ opacity: 0, rotate: -90, scale: 0.8 }}
+                    transition={{ duration: 0.16 }}
+                    className="inline-flex"
+                  >
+                    <Menu className="w-5 h-5" />
+                  </motion.span>
+                )}
+              </AnimatePresence>
             </button>
           </div>
         </div>
       </div>
 
-      {/* Mobile & Tablet Drawer Menu */}
+      {/* Smartphone & Tablet Hamburger Dropdown Menu */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:hidden border-b border-[#E2DACD] dark:border-[#2A2A2A] bg-[#F4F0E8]/98 dark:bg-[#101010]/98 backdrop-blur-md px-4 pt-3 pb-6 shadow-warm-lg max-h-[82vh] overflow-y-auto"
+            id="mobile-nav-dropdown"
+            initial={{ opacity: 0, y: -10, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -8, scale: 0.98 }}
+            transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:hidden px-4 sm:px-6 pt-2.5"
           >
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 mb-4">
-              {navLinks.map((link) => {
-                const isActive = activeSection === link.href;
-                return (
-                  <a
-                    key={link.href}
-                    href={link.href}
-                    onClick={(e) => handleLinkClick(e, link.href)}
-                    aria-current={isActive ? 'page' : undefined}
-                    className={`flex items-center justify-between px-3.5 py-2.5 text-sm font-medium rounded-xl transition-colors duration-150 ${
-                      isActive
-                        ? 'bg-[#C47745]/12 text-[#C47745] border border-[#C47745]/30'
-                        : 'text-[#171717] dark:text-[#F4F0E8] hover:bg-[#EFE9DF] dark:hover:bg-[#171717]'
-                    }`}
-                  >
-                    <span>{link.label}</span>
-                    {isActive && <span className="w-1.5 h-1.5 rounded-full bg-[#C47745]" />}
-                  </a>
-                );
-              })}
-            </div>
+            <div className="max-w-7xl mx-auto rounded-2xl bg-[#F4F0E8] dark:bg-[#171717] border border-[#E2DACD] dark:border-[#2A2A2A] shadow-warm-lg p-3.5 max-h-[calc(100vh-5.5rem)] overflow-y-auto">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 mb-3.5">
+                {navLinks.map((link, idx) => {
+                  const isActive = activeSection === link.href;
+                  return (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      onClick={(e) => handleLinkClick(e, link.href)}
+                      aria-current={isActive ? 'page' : undefined}
+                      className={`min-h-[44px] flex items-center justify-between px-3.5 py-2.5 text-sm font-medium rounded-xl transition-colors duration-150 active:scale-[0.99] ${
+                        isActive
+                          ? 'bg-[#C47745]/12 text-[#C47745] border border-[#C47745]/35 font-semibold'
+                          : 'text-[#171717] dark:text-[#F4F0E8] hover:bg-[#EFE9DF] dark:hover:bg-[#222222] border border-transparent'
+                      }`}
+                    >
+                      <span className="flex items-center gap-2.5">
+                        <span
+                          className={`text-[11px] font-mono tabular-nums ${
+                            isActive ? 'text-[#C47745]' : 'text-[#77736D] dark:text-[#9A968F]'
+                          }`}
+                        >
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <span>{link.label}</span>
+                      </span>
+                      {isActive && <span className="w-1.5 h-1.5 rounded-full bg-[#C47745]" aria-hidden="true" />}
+                    </a>
+                  );
+                })}
+              </div>
 
-            <div className="pt-3 border-t border-[#E2DACD] dark:border-[#2A2A2A]">
-              <a
-                href="#contact"
-                onClick={(e) => handleLinkClick(e, '#contact')}
-                className="w-full flex items-center justify-center gap-2 py-3 text-xs font-semibold uppercase tracking-wider text-[#F4F0E8] bg-[#C47745] hover:bg-[#AF6434] rounded-xl shadow-warm-sm transition-colors duration-150"
-              >
-                <MessageSquare className="w-4 h-4" />
-                <span>{t('hero.ctaPrimary') || 'Konsultasi Sekarang'}</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
+              <div className="pt-3 border-t border-[#E2DACD] dark:border-[#2A2A2A]">
+                <a
+                  href="#contact"
+                  onClick={(e) => handleLinkClick(e, '#contact')}
+                  className="w-full min-h-[44px] flex items-center justify-center gap-2 py-3 px-4 text-xs font-semibold uppercase tracking-wider text-[#F4F0E8] bg-[#C47745] hover:bg-[#AF6434] rounded-xl shadow-warm-sm transition-colors duration-150 active:scale-[0.99]"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  <span>{t('hero.ctaPrimary') || 'Konsultasi Sekarang'}</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              </div>
             </div>
           </motion.div>
         )}
       </AnimatePresence>
     </header>
+    </>
   );
 };
